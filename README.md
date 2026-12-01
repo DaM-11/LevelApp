@@ -29,7 +29,7 @@
 4. **Déployer > Nouveau déploiement > Application Web**, avec *Exécuter en tant que : Moi* et *Qui peut accéder : Tout le monde*. Copie l'adresse qui se termine par **/exec**.
 
 ### 3. Connecter l'appli sur l'iPhone
-1. Ouvre l'adresse de l'appli Level dans **Safari**.
+1. Ouvre l'adresse de l'appli Level dans **Safari** : https://dam-11.github.io/LevelApp/
 2. **Partager > Sur l'écran d'accueil**, puis ouvre Level depuis l'icône.
 3. Dans **Réglages**, colle l'adresse **/exec** et ton code d'accès, puis **Enregistrer et tester**. Indique aussi ton poids de corps si tu fais des exercices lestés.
 
