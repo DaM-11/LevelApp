@@ -13,7 +13,7 @@
 | Fichier | Rôle |
 |---|---|
 | `demo.xlsx` | Modèle du carnet : programme d'exemple et quelques séances de démonstration. |
-| `Code_initialisation.gs` | Script à coller dans le Google Sheet. Il fait le lien entre l'appli et tes données. |
+| `Code.gs` | Script à coller dans le Google Sheet. Il fait le lien entre l'appli et tes données. |
 
 ## Initialisation
 
